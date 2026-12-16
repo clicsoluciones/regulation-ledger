@@ -1,0 +1,48 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Verify the workspace
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v6
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          cache: 'npm'
+
+      - name: Install the dependencies of the lockfile
+        run: npm ci
+
+      - name: Typecheck the workspace
+        run: npm run typecheck
+
+      - name: Lint the workspace
+        run: npm run lint
+
+      - name: Check the formatting
+        run: npm run format:check
+
+      - name: Test the workspace
+        run: npm test
+
+      - name: Run the command line interface
+        run: |
+          npx --no-install regulation-ledger --version
+          npx --no-install regulation-ledger --help
+          printf '%s\n' '{"sector":"7410","numEmployees":12,"riskClass":"II","jurisdiction":"CO"}' > "$RUNNER_TEMP/profile.json"
+          npx --no-install regulation-ledger check --profile "$RUNNER_TEMP/profile.json"
+          mkdir -p "$RUNNER_TEMP/ledger"
+          npx --no-install regulation-ledger verify --ledger "$RUNNER_TEMP/ledger"

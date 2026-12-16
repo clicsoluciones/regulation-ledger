@@ -1,0 +1,35 @@
+{
+  "name": "@regulation-ledger/cli",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Command line interface of regulation-ledger: applicability check and evidence ledger verification.",
+  "type": "module",
+  "license": "MPL-2.0",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  },
+  "bin": {
+    "regulation-ledger": "./bin/regulation-ledger.ts"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json && tsc -p tsconfig.bin.json",
+    "test": "vitest run"
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "dependencies": {
+    "@regulation-ledger/colombia": "*",
+    "@regulation-ledger/core": "*",
+    "@regulation-ledger/snapshot": "*"
+  }
+}

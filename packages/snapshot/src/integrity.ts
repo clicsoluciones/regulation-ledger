@@ -570,7 +570,9 @@ export function verifyLedgerDirectory(root: string): IntegrityReport {
   }
 
   if (!statSync(root).isDirectory()) {
-    return buildReport(0, [{ index: undefined, message: `ledger path is not a directory ("${root}")` }]);
+    return buildReport(0, [
+      { index: undefined, message: `ledger path is not a directory ("${root}")` },
+    ]);
   }
 
   return verifyLedgerText(readTextFile(ledgerFilePath(root)) ?? '', (id) =>

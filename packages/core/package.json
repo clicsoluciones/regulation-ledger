@@ -1,0 +1,23 @@
+{
+  "name": "@regulation-ledger/core",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Core registry and profile engine for regulation-ledger.",
+  "type": "module",
+  "license": "MPL-2.0",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run"
+  }
+}

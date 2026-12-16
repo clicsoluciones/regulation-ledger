@@ -81,18 +81,33 @@ English documentation: [`docs/en/`](docs/en/).
 
 ## Desarrollo y transparencia
 
+**En este repositorio se permite el desarrollo asistido por IA, y aquí se declara.**
+Los agentes siguientes participan en el flujo de desarrollo. Son herramientas de
+desarrollo: no forman parte del software que se publica desde este repositorio. El
+sprint `v0.1.0-alpha` es el primer trabajo realizado bajo esta política. Todos ellos
+corren como sesiones de agentes OpenCode.
+
+| Agente | Rol |
+| --- | --- |
+| `gentle-ai-explore` | Exploración y análisis de solo lectura del código. |
+| `gentle-ai-worker` | Implementación de cambios de código y documentación. |
+| `gentle-ai-verify` | Ejecución de pruebas y verificaciones. |
+| `gentle-orchestrator` | Planificación, delegación y revisión del trabajo. |
+
+**Revisión humana del maintainer.** Los cambios producidos por los agentes llegan como
+commits propuestos. El maintainer revisa cada diff a mano, decide qué se acepta y sigue
+siendo responsable del código y la documentación que se publican aquí. Los releases se
+publican solo con autorización explícita del maintainer.
+
+**Declaración por cambio.** La participación de los agentes queda registrada en el
+registro de cambios que acompaña el trabajo: el pull request, el issue o el registro de
+tareas. Se pide a los colaboradores indicar en el mensaje del commit si alguna parte
+del cambio fue generada por máquina, y asumir la responsabilidad del resultado.
+
 **Uso pasado de IA generativa.** La especificación técnica y la documentación de este
 repositorio fueron redactadas con asistencia de IA antes de que el proyecto adoptara una
 política escrita sobre IA generativa. Esa asistencia se declara aquí para el registro, y
 el contenido subyacente fue revisado y es responsabilidad del maintainer.
-
-**De ahora en adelante.** El código y la documentación nuevos se escriben a mano. No se
-usa IA generativa para producir código, diseño ni documentación en este repositorio.
-Cuando se usa herramienta de IA en modo read-only (por ejemplo, análisis estático de
-código existente), se declara commit a commit en el mensaje del commit.
-
-Se pide a los colaboradores indicar en el mensaje del commit si alguna parte del cambio
-fue generada por máquina, y asumir la responsabilidad del resultado.
 
 ## Extensión opcional de asistencia
 

@@ -19,8 +19,13 @@
   ],
   "scripts": {
     "build": "npm run build --workspaces --if-present",
-    "test": "npm run test --workspaces --if-present",
-    "lint": "npm run lint --workspaces --if-present"
+    "typecheck": "tsc -p tsconfig.json && npm run typecheck --workspaces --if-present",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "format": "prettier --write eslint.config.js vitest.config.ts package.json tsconfig.json tsconfig.base.json .prettierrc.json packages/core/package.json packages/core/src packages/core/test packages/validate/package.json packages/validate/src packages/validate/test packages/colombia/package.json packages/colombia/src packages/colombia/test packages/snapshot/package.json packages/snapshot/tsconfig*.json packages/snapshot/src packages/snapshot/test packages/snapshot/scripts packages/cli/package.json packages/cli/tsconfig*.json packages/cli/bin packages/cli/src packages/cli/test",
+    "format:check": "prettier --check eslint.config.js vitest.config.ts package.json tsconfig.json tsconfig.base.json .prettierrc.json packages/core/package.json packages/core/src packages/core/test packages/validate/package.json packages/validate/src packages/validate/test packages/colombia/package.json packages/colombia/src packages/colombia/test packages/snapshot/package.json packages/snapshot/tsconfig*.json packages/snapshot/src packages/snapshot/test packages/snapshot/scripts packages/cli/package.json packages/cli/tsconfig*.json packages/cli/bin packages/cli/src packages/cli/test"
   },
   "engines": {
     "node": ">=20.0.0",
@@ -39,5 +44,15 @@
     "colombia",
     "open-source",
     "mpl-2.0"
-  ]
+  ],
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@types/node": "26.6.12",
+    "eslint": "10.17.0",
+    "globals": "17.15.0",
+    "prettier": "3.10.3",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.76.0",
+    "vitest": "5.1.2"
+  }
 }

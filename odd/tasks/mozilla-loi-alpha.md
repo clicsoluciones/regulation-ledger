@@ -23,8 +23,8 @@ Test runner: npm, Vitest, TypeScript, ESLint; exact commands recorded as impleme
 - T5 — S4 — delegated (brief requires worker per sprint day) — complete — 0d8f40e.
 - T6 — S5 — delegated (brief requires worker per sprint day) — complete — 73fafe6.
 - T7 — S6 — delegated (brief requires worker per sprint day) — partial — f0ebbe8; local verification green, GitHub CI status pending.
-- T8 — S7-S9 — inline — partial — README guide complete; GitHub Release pending authorized credential/session.
-- T9 — S8-S9 — inline — partial — LOI metrics recorded; release and green badge remain pending.
+- T8 — S7-S9 — inline — partial — c2b03ad; README guide complete, GitHub Release pending authorized credential/session.
+- T9 — S8-S9 — inline — partial — c2b03ad; LOI metrics recorded, release and green badge remain pending.
 
 ## Log
 

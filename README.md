@@ -80,18 +80,33 @@ Documentación en español: [`docs/es/`](docs/es/).
 
 ## Development and transparency
 
+**AI-assisted development is permitted in this repository, and it is disclosed here.**
+The agents below take part in the development workflow. They are development-time tools:
+they are not part of the software published from this repository. The `v0.1.0-alpha`
+sprint is the first work carried out under this policy. All of them run as OpenCode
+agent sessions.
+
+| Agent | Role |
+| --- | --- |
+| `gentle-ai-explore` | Read-only exploration and analysis of the codebase. |
+| `gentle-ai-worker` | Implementation of code and documentation changes. |
+| `gentle-ai-verify` | Running tests and verification checks. |
+| `gentle-orchestrator` | Planning, delegation, and review of the work. |
+
+**Human maintainer review.** Agent-produced changes arrive as proposed commits. The
+maintainer reviews each diff by hand, decides what is accepted, and stays responsible
+for the code and the documentation published here. Releases are published only under
+explicit maintainer authorization.
+
+**Disclosure per change.** Agent involvement is recorded in the change record that
+carries the work: the pull request, the issue, or the task log. Contributors are asked
+to state in their commit message whether any part of the change was machine-generated,
+and to own the result of their work.
+
 **Past use of generative AI.** The technical specification and the documentation in this
 repository were drafted with AI assistance before this project adopted a written policy
 on generative AI. That assistance is disclosed here for the record, and the underlying
 content was reviewed and is owned by the maintainer.
-
-**Going forward.** New code and documentation are written by hand. Generative AI is not
-used to produce code, design, or documentation in this repository. Where AI tooling is
-used for read-only review (for example, static analysis of existing code), it is
-disclosed per-commit in the commit message.
-
-Contributors are asked to state in their commit message whether any part of the change
-was machine-generated, and to own the result of their work.
 
 ## Optional assistant extension
 

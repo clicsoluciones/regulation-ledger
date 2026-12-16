@@ -17,6 +17,8 @@ export type {
   SchemaRegistry,
 } from './registry.js';
 export { filterApplicableSchemas, isSchemaApplicable } from './applicability.js';
+export { detectBreakingChanges } from './breaking.js';
+export type { BreakingChangeReport } from './breaking.js';
 
 /** Scoped name of the core package inside the workspace. */
 export const CORE_PACKAGE_NAME = '@regulation-ledger/core';
@@ -42,6 +44,7 @@ export const corePackage: CorePackageDescriptor = Object.freeze({
     'corePackage',
     'createPymeProfile',
     'createSchemaRegistry',
+    'detectBreakingChanges',
     'filterApplicableSchemas',
     'getRegisteredSchema',
     'isSchemaApplicable',

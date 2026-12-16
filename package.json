@@ -24,8 +24,8 @@
     "lint:fix": "eslint . --fix",
     "test": "vitest run",
     "test:watch": "vitest",
-    "format": "prettier --write eslint.config.js vitest.config.ts package.json tsconfig.json tsconfig.base.json .prettierrc.json packages/core/package.json packages/core/src packages/core/test packages/validate/package.json packages/validate/src packages/validate/test",
-    "format:check": "prettier --check eslint.config.js vitest.config.ts package.json tsconfig.json tsconfig.base.json .prettierrc.json packages/core/package.json packages/core/src packages/core/test packages/validate/package.json packages/validate/src packages/validate/test"
+    "format": "prettier --write eslint.config.js vitest.config.ts package.json tsconfig.json tsconfig.base.json .prettierrc.json packages/core/package.json packages/core/src packages/core/test packages/validate/package.json packages/validate/src packages/validate/test packages/colombia/package.json packages/colombia/src packages/colombia/test",
+    "format:check": "prettier --check eslint.config.js vitest.config.ts package.json tsconfig.json tsconfig.base.json .prettierrc.json packages/core/package.json packages/core/src packages/core/test packages/validate/package.json packages/validate/src packages/validate/test packages/colombia/package.json packages/colombia/src packages/colombia/test"
   },
   "engines": {
     "node": ">=20.0.0",
